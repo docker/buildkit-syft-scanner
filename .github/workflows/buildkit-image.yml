@@ -35,7 +35,7 @@ env:
 
 jobs:
   create:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     permissions:
       contents: read # same as global permission
       id-token: write # for logging in to Docker Hub with GitHub OIDC
