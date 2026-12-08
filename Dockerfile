@@ -16,7 +16,7 @@
 
 ARG GO_VERSION="1.26"
 # renovate: datasource=docker depName=alpine
-ARG ALPINE_VERSION="3.24"
+ARG ALPINE_VERSION="3.25"
 # renovate: datasource=github-releases depName=tonistiigi/xx
 ARG XX_VERSION="1.10.0"
 # renovate: datasource=docker depName=mcr.microsoft.com/windows/nanoserver versioning=regex:^ltsc(?<major>\d+)$
