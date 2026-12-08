@@ -6,7 +6,7 @@ require (
 	github.com/anchore/go-logger v0.2.0
 	github.com/anchore/stereoscope v0.4.2
 	github.com/anchore/syft v1.57.2
-	github.com/in-toto/in-toto-golang v0.10.0
+	github.com/in-toto/in-toto-golang v0.11.0
 	github.com/pkg/errors v0.9.1
 	github.com/sirupsen/logrus v1.10.2
 	modernc.org/sqlite v1.61.1
